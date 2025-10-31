@@ -1,0 +1,1 @@
+web: gunicorn student_root.student_root.wsgi
