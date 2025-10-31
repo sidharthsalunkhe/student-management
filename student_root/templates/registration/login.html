@@ -1,0 +1,14 @@
+
+
+{% extends "layout.html" %}
+
+{% block content %}
+
+    <h3>Faculty Sign In</h3>
+    <form method="post">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button class="btn btn-warning" type="submit">Sign In</button>
+        <a href="{% url 'home' %}" class="btn btn-primary">Back</a>
+    </form>
+{% endblock %}
